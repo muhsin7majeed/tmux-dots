@@ -32,6 +32,12 @@ run '~/.tmux/plugins/tpm/tpm'
 
 ```
 
+### Open pane in current directory
+```
+bind - split-window -v -c "#{pane_current_path}"
+bind | split-window -h -c "#{pane_current_path}"
+```
+
 #### Source `tmux.conf`.
 
 ```
